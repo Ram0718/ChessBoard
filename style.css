@@ -1,0 +1,98 @@
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    height: 1223px;
+    width: 1500px;
+
+}
+.main1{
+    display: flex;
+    width: 1500px;
+    flex-wrap: wrap;
+    height:150px ; 
+    flex-shrink: 0; 
+
+}
+.main2{
+    display: flex;
+    width: 1500px;
+    flex-wrap: wrap;
+    height:150px ; 
+    flex-shrink: 0; 
+
+}
+.main3{
+    display: flex;
+    width: 1500px;
+    flex-wrap: wrap;
+    height:150px ; 
+    flex-shrink: 0; 
+
+}
+.main4{
+    display: flex;
+    width: 1500px;
+    flex-wrap: wrap;
+    height:150px ; 
+    flex-shrink: 0; 
+
+}
+.main5{
+    display: flex;
+    width: 1500px;
+    flex-wrap: wrap;
+    height:150px ; 
+    flex-shrink: 0; 
+
+}
+.main6{
+    display: flex;
+    width: 1500px;
+    flex-wrap: wrap;
+    height:150px ; 
+    flex-shrink: 0; 
+
+}
+.main7{
+    display: flex;
+    width: 1500px;
+    flex-wrap: wrap;
+    height:150px ; 
+    flex-shrink: 0; 
+
+}
+.main8{
+    display: flex;
+    width: 1500px;
+    flex-wrap: wrap;
+    height:150px ; 
+    flex-shrink: 0; 
+
+}
+div{
+    display: flex;
+    width: 184px;
+    border: 2px solid black;
+    flex-wrap: wrap;
+    height:150px ; 
+    flex-shrink: 0; 
+}
+/* div:nth-child(even){
+    background-color: brown;
+} */
+ .c1:nth-child(even){
+    background-color: #b58863;
+ }
+  .c1:nth-child(odd){
+    background-color: #f0d9b5;
+ }
+ .c2:nth-last-child(odd){
+     background-color: #f0d9b5;
+ }
+  .c2:nth-last-child(even){
+     background-color:  #b58863;
+ }
+ img{
+margin-left: 20%;
+
+ }
